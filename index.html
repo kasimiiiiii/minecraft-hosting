@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kasimi's Hosting</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), 
+                        url('https://wallpapercave.com/wp/wp4676582.jpg');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            color: #e0e0e0;
+            line-height: 1.6;
+            animation: fadeIn 1s ease-in-out;
+        }
+        @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+        header {
+            background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), 
+                        url('https://wallpapercave.com/wp/wp4676582.jpg');
+            background-size: cover;
+            background-position: center;
+            color: #fff;
+            padding: 60px 20px;
+            text-align: center;
+            animation: slideDown 1.5s ease-out;
+            backdrop-filter: blur(5px);
+        }
+        @keyframes slideDown { from { transform: translateY(-50px); opacity: 0; } to { transform: translateY(0); opacity: 1; } }
+        header h1 { 
+            margin: 0; 
+            font-size: 4em; 
+            text-shadow: 3px 3px 10px rgba(0, 0, 0, 0.8);
+        }
+        header p {
+            font-size: 1.3em;
+            text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.7);
+        }
+        .container { max-width: 1200px; margin: 0 auto; padding: 20px; }
+        section {
+            margin-bottom: 40px;
+            padding: 30px;
+            background-color: rgba(40, 40, 40, 0.95);
+            border-radius: 8px;
+            box-shadow: 0 0 20px rgba(0,0,0,0.5);
+        }
+        section h2 {
+            color: #4CAF50;
+            font-size: 2em;
+            margin-bottom: 20px;
+        }
+        .features { 
+            display: flex; 
+            flex-wrap: wrap; 
+            justify-content: space-around; 
+        }
+        .feature-item {
+            flex: 1 1 200px;
+            text-align: center;
+            margin: 10px;
+            padding: 20px;
+            background-color: rgba(60, 60, 60, 0.8);
+            border: 1px solid #555;
+            border-radius: 8px;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        .feature-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 5px 20px rgba(76, 175, 80, 0.5);
+        }
+        .feature-item h3 {
+            color: #4CAF50;
+            font-size: 1.3em;
+        }
+        .pricing { 
+            text-align: center; 
+            font-size: 1.5em; 
+            color: #4CAF50; 
+        }
+        .pricing strong {
+            font-size: 1.4em;
+            color: #66BB6A;
+        }
+        .support { text-align: center; }
+        .support img { 
+            margin: 10px; 
+            background-color: rgba(255, 255, 255, 0.1);
+            padding: 10px;
+            border-radius: 8px;
+        }
+        .support p {
+            font-size: 1.1em;
+        }
+        .get-started { text-align: center; }
+        .get-started img { 
+            width: 200px; 
+            height: 150px; 
+            margin-bottom: 20px; 
+            border-radius: 8px;
+            box-shadow: 0 0 15px rgba(0,0,0,0.5);
+        }
+        .get-started button {
+            background-color: #4CAF50;
+            color: white;
+            padding: 15px 30px;
+            font-size: 1.2em;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background-color 0.3s, transform 0.3s;
+        }
+        .get-started button:hover {
+            background-color: #66BB6A;
+            transform: scale(1.05);
+        }
+        footer {
+            background-color: rgba(40, 40, 40, 0.95);
+            color: #aaa;
+            text-align: center;
+            padding: 15px;
+            border-top: 2px solid #4CAF50;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Kasimi's Hosting</h1>
+    <p>Reliable, high-performance hosting for your Minecraft server.</p>
+</header>
+
+<div class="container">
+
+    <section>
+        <h2>Features</h2>
+        <div class="features">
+            <div class="feature-item">
+                <div style="font-size: 60px;">💾</div>
+                <h3>10GB RAM</h3>
+                <p>Plenty of memory for smooth gameplay and large worlds.</p>
+            </div>
+
+            <div class="feature-item">
+                <div style="font-size: 60px;">⚙️</div>
+                <h3>4 CPU Cores</h3>
+                <p>Powerful processing for lag-free experiences.</p>
+            </div>
+
+            <div class="feature-item">
+                <div style="font-size: 60px;">👁️</div>
+                <h3>High Performance</h3>
+                <p>Optimized servers for the best Minecraft experience.</p>
+            </div>
+
+            <div class="feature-item">
+                <div style="font-size: 60px;">➕</div>
+                <h3>24-Hour Free Trial</h3>
+                <p>Test our service risk-free before committing.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="pricing">
+        <h2>Pricing</h2>
+        <div style="font-size: 80px;">💰</div>
+        <p>Our hosting plan is available for just <strong>€3.99 per month</strong>.</p>
+    </section>
+
+    <section class="support">
+        <h2>Support</h2>
+
+        <img src="https://upload.wikimedia.org/wikipedia/commons/b/b5/PayPal.svg" alt="PayPal Logo" width="120">
+
+        <p>Payments accepted via PayPal. Contact for payment details.</p>
+
+        <img src="https://cdn-icons-png.flaticon.com/512/3670/3670157.png" alt="Discord Logo" width="80">
+
+        <p>For support or to buy hosting, message me on Discord:<br>
+        <strong>kassimiiiii</strong></p>
+    </section>
+
+    <section class="get-started">
+        <h2>How to Get Started</h2>
+        <img src="https://wallpapercave.com/wp/wp4676582.jpg" alt="Minecraft Server">
+        <p>Ready to host your Minecraft server? Enjoy the 24-hour free trial!</p>
+        <button onclick="alert('Contact us on Discord: kassimiiiii')">Get Started</button>
+    </section>
+
+</div>
+
+<footer>
+    <p>&copy; 2025 Kasimi's Hosting. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
